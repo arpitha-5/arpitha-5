@@ -305,7 +305,7 @@ A healthcare management application with dedicated panels for managing healthcar
 </a>
 
 <a href="mailto:arpithamedarametla@gmail.com">
-<img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EMAIL-Contact%20Me-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 </p>
 
