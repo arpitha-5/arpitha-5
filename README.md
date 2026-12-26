@@ -304,9 +304,11 @@ A healthcare management application with dedicated panels for managing healthcar
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:arpithamedarametla@gmail.com">
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=arpithamedarametla@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/EMAIL-Contact%20Me-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
+
 </p>
 
 ---
