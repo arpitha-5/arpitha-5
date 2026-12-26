@@ -306,14 +306,16 @@ A healthcare management application with dedicated panels for managing healthcar
 
 <div align="center">
 
-<p>
-<i>Watching my contributions grow, one commit at a time.</i>
-</p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arpitha-5/arpitha/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arpitha-5/arpitha/output/github-contribution-grid-snake.svg"/>
-  <img alt="Purple GitHub Contribution Snake" src="https://raw.githubusercontent.com/arpitha-5/arpitha/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/arpitha-5/arpitha/output/github-contribution-grid-snake-dark.svg"/>
+
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/arpitha-5/arpitha/output/github-contribution-grid-snake.svg"/>
+
+  <img alt="Purple Contribution Snake"
+    src="https://raw.githubusercontent.com/arpitha-5/arpitha/output/github-contribution-grid-snake.svg"
+    width="100%"/>
 </picture>
 
 </div>
