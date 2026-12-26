@@ -94,8 +94,10 @@
 <h2 align="center">⚙️ YAML & DEVOPS</h2>
 
 <p align="center">
-<i>Exploring workflow automation and modern development practices.</i>
+  Exploring workflow automation and modern development practices.
 </p>
+
+<div align="center">
 
 ```yaml
 name: Build and Deploy
@@ -103,14 +105,12 @@ name: Build and Deploy
 on:
   push:
     branches: [main]
-
   pull_request:
     branches: [main]
 
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -120,6 +120,15 @@ jobs:
 
       - name: Workflow Status
         run: echo "Build completed successfully!"
+```
+
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Workflow%20Automation-8B5CF6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-A855F7?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/YAML-C084FC?style=for-the-badge" />
+</p>
 ```
 
 <p align="center">
