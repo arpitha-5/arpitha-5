@@ -1,0 +1,35 @@
+name: Generate Purple Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate Purple Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: arpitha-5
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=%23A855F7&color_dots=%2316121F,%233B0764,%237E22CE,%23A855F7,%23E9D5FF
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23C084FC&color_dots=%2316121F,%234C1D95,%237E22CE,%23A855F7,%23E9D5FF
+
+      - name: Deploy Purple Snake
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+          force_orphan: true
