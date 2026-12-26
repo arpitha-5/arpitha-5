@@ -91,22 +91,7 @@
 
 <!-- ================= YAML & DEVOPS ================= -->
 
-<h2 align="center">⚙️ YAML & DEVOPS</h2>
 
-<p align="center">
-  <i>Exploring workflow automation and modern development practices.</i>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/YAML-8B5CF6?style=for-the-badge&logo=yaml&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-A855F7?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI%2FCD-C084FC?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=yaml,docker,githubactions&theme=dark" />
-</p>
 
 <!-- ================= FEATURED PROJECTS ================= -->
 
