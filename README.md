@@ -279,30 +279,22 @@ A healthcare management application with dedicated panels for managing healthcar
 ---
 
 <!-- ================= GITHUB STATISTICS ================= -->
-
 <h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arpitha-5&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=FFFFFF"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=arpitha-5&theme=midnight-purple&hide_border=true&background=0D1117&ring=A855F7&fire=C084FC&currStreakLabel=C084FC"/>
-
-<br/>
-
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpitha-5&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=FFFFFF"/>
+<img src="https://streak-stats.demolab.com?user=arpitha-5&theme=midnight-purple&hide_border=true&background=0D1117&ring=A855F7&fire=C084FC&currStreakLabel=C084FC" width="80%"/>
 
 </div>
 
 ---
 
 <!-- ================= ACTIVITY GRAPH ================= -->
-
 <h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arpitha-5&bg_color=0D1117&color=C084FC&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img src="https://github-act-graph.rodriaum.com/graph?username=arpitha-5&bg_color=0D1117&color=C084FC&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
